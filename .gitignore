@@ -1,0 +1,11 @@
+build/
+src/gen/
+*.ihx
+*.map
+*.noi
+*.lst
+*.sav
+__pycache__/
+# local test ROMs
+m5*.gbc
+caelum.gbc
